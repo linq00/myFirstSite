@@ -1,0 +1,142 @@
+/* 
+1200 - 1199
+992 - 991
+768 - 767
+576 - 575
+460 - 459
+414 - 413
+375 - 374
+320 - 319
+ */
+ @media screen and (max-width:1199px){
+    header form div input[type="text"]{
+        width: 66px;
+    }
+    header form div{
+        width: 200px;
+    }
+ }
+ @media screen and (max-width:991px) {
+header .container{
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-left: 75px;
+   
+}
+header .container img{
+    margin-left: 50px;
+}
+header form div{
+    width: 300px;
+}
+}
+@media screen and (max-width:767px){
+header .menu.sylki {
+    margin:0 15px ;    
+}
+footer .right form div{
+    width: 350px;
+}
+footer .container{
+    flex-wrap: wrap;
+}
+footer .container .right{
+    margin-top: 30px;
+    margin-left: auto;
+    margin-right: auto;
+}
+footer .copyrights{
+    margin-top: 35px;
+}
+}
+
+@media screen and (max-width:576px){
+  
+    header form div,header div.cart .d-flex{
+        flex-wrap: wrap; 
+    }
+    header form div{
+        width: 220px;
+    }
+    header .container nav.menu .sylki a{
+    margin:0 0 5px 5px;
+    
+    }
+    header .container img{
+        margin-right: 20px;
+    }
+    
+    }
+@media screen and (max-width:460px) {
+    header .container nav.menu .sylki a{
+        margin-bottom: 0 0  20px 0;
+    }  
+    header .container img{
+        margin-bottom: 10px;
+    }
+    header form div{
+        margin: 15px 150px 0 70px;
+    }
+   header div.cart.d-flex{
+    margin: 10px 210px 0 0;
+   }
+   footer .left .nav{
+    margin-left: 35px;
+   }
+}
+@media screen and (max-width:414px){
+  
+    header .burgericon img{
+        display: inline-block;
+        margin: 0;
+        margin-right: 70px;
+    }
+    header .container .menu{
+        display: none;
+    }
+   
+    header .container nav.menu .sylki a{
+    margin: 0 0 30px 0;
+    }
+
+    header .container nav.menu .sylki a{
+        display: block;
+        margin-bottom: 5px;
+        margin-top: 5px;
+       
+    }
+    header .container nav.menu .sylki a:hover, header .container nav.menu .sylki a.act{
+        border-bottom: none;
+        margin-bottom: 5px;
+        margin-top: 5px;
+        color: brown;
+        padding: 0;
+    }
+}
+@media screen and (max-width:375px){
+    footer .right form div{
+        width: 275px;
+    }
+    footer .left nav {
+        margin-left: 95px;
+    }
+    footer .left figure figcaption{
+        width: 40px;
+    }
+}
+@media screen and (max-width:320px){
+    header .container img, header .container.burgericon img{
+        display:inline;
+       margin: 0;
+    }
+    header .container img{
+        margin-right: 50px;
+    }
+    header .container.burgericon img{
+        margin-right: 50px;
+    }
+    header .container div.cart img{
+       margin-left: 30px;
+       margin-right: 0;
+    } 
+}

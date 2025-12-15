@@ -1,0 +1,204 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+@font-face {
+    font-family:pixefillysans;
+    font-weight: normal;
+    font-style: normal;
+    src: url("../fonts/PixelifySans-Regular.ttf");
+}
+
+body{
+    font-family: "pixefillysans", Arial, Helvetica, sans-serif;
+    width: 100%;
+    font-size: 16px;
+}
+
+.container-fluid{
+    width: 100%;
+}
+
+.container{
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+header .container img{
+    height: 70px;
+    width: 70px;
+}
+
+  .d-flex{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+ header .container{
+    padding: 40px 20px;
+}
+ header .container .menu a{
+    font-size: 0.938em;
+    text-decoration: none;
+    color: black;
+    margin: 20px;
+    justify-content: space-between;
+    font-style: normal;
+}
+ header .container .menu a:hover,
+ header .container .menu a.act{
+    color: brown;
+    padding-bottom: 3px;
+    border-bottom: 3px solid brown;
+}
+ header form div{
+    justify-content: center;
+    padding: 10px 20px;
+    border: 1px solid brown;
+    border-radius: 20px;
+    width: 320px;
+}
+ header form div input[type="submit"]{
+    width: 18px;
+    height: 18px;
+    background: url(../images/1.png) no-repeat;
+    background-size: cover ;
+    border: none;
+}
+ header form div input[type="submit"]:hover{
+    cursor: pointer ;
+}
+ header form div input[type="text"]{
+    border: none;
+    margin-right: 10px;
+    width: 300px;
+    font-family: pixefillysans;
+    font-size: 0.938em;
+}
+ header .cart div p{
+    font-size: 0.928em;
+}
+ header .cart div a{
+    font-size: 0.850em;
+    color: brown;
+    text-decoration: none; 
+}
+ header .cart{
+    align-items: flex-start;
+}
+header .cart img{
+   height: 50px;
+   width: 50px;
+    margin-right: 7px;
+}
+header .burgericon img{
+   height: 35px;
+   width: 35px; 
+   display: none;
+}
+footer{
+   background-color: brown;
+   padding: 10px 20px;
+}
+footer .container{
+   align-items: flex-start;
+}
+footer .left{
+   align-items: flex-start ;
+}
+footer .left figure img{
+   margin-top: 10px;
+   height: 40px;
+   width: 40px;
+}
+footer .left figure figcaption{
+   color: white;
+   font-size: 0.875em;
+   margin-top: 10px;
+}
+footer .left nav{
+   display: block;
+   margin-left: 100px;
+}
+footer .left nav a {
+   display: block;
+   font-size: 0.875em;
+   color: white;
+   margin-top: 10px;
+   text-decoration: none;
+}
+footer .left nav a:hover, footer .left nav a.act {
+   padding-bottom: 3px;
+   border-bottom: 2px solid white;
+}
+footer .right form div{
+   justify-content: left;
+   width: 458px;
+   border-bottom:1px solid white ;
+}
+footer .right form input[type="text"]{
+   padding: 8px 0;
+   width: 90%;
+   background: none;
+   border: none;
+   font-family: pixefillysans;
+   font-size: 0.938em;
+}
+footer .right form input::placeholder{
+   color: rgba(255, 255, 255, 0.592);
+}
+
+footer .right form input[type="submit"]{
+   width: 15px;
+   height: 15px;
+   background: url("../images/1.jpg") no-repeat;
+   background-size: cover;
+   border: none;
+  
+}
+footer .right div{
+   text-align: center;
+   color: rgba(255, 255, 255, 0.807);
+   font-size: 0.625em;
+   margin-top: 10px;
+   margin-bottom: 10px;
+}
+footer .right .box{
+   width: 40px;
+   height: 40px;
+   display: inline-block; 
+   margin-top: 15px;
+   margin-right: 10px;
+}
+footer .right .inst{
+   background: url('../images/инст.png') no-repeat;
+   background-size: cover;
+}
+ footer .right .inst:hover{
+    background: url('../images/tg-hover.png') no-repeat;
+    background-size: cover;
+}
+  footer .right .tg{
+   background: url('../images/вк.png') no-repeat;
+   background-size: cover;
+}
+  footer .right .tg:hover{
+   background: url('../images/tg-hover.png') no-repeat;
+   background-size: cover;
+}
+   footer .right .vk{
+      background: url('../images/тг.png') no-repeat;
+      background-size: cover;
+}  
+   footer .right .vk:hover{
+   background: url('../images/tg-hover.png') no-repeat;
+   background-size: cover;
+}
+footer .copyrights {
+    text-align: center;
+    color: white;
+    font-size: 0.750em;
+    margin-top: 50px;
+}

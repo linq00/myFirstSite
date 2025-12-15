@@ -1,0 +1,182 @@
+.block1{
+    justify-content: left;
+    align-items: flex-start;
+}
+.block1 .menu{
+width: 200px;
+}
+.block1 .menu a{
+    display: block;
+   text-decoration: none;
+   color: black;
+   font-size: 1.125em;
+   margin-bottom: 10px; 
+   padding: 5px;
+}
+.block1 .menu a:hover{
+    color: white;
+    font-weight:normal;
+    background-color: brown;
+    border-radius: 10px;
+}
+.block1 .items .sort p{
+    color: black;
+    font-size: 1em;
+    margin-top: 12px;
+    margin-left: 25px;
+    margin-bottom: 12px;
+}
+main img{
+    width: 150px;
+    height: 150px;
+}
+.block1 .items .box  figcaption{
+    margin-bottom: 5px;
+    color: black;
+  
+}
+.box figure figcaption p span{
+    font-size: 1.250em;
+    font-weight: 500;
+}
+.box figure figcaption p{
+    font-size: 0.938em;
+}
+.box figure .title{
+    color: black;
+    font-size: 1.25em;
+}
+.box button{
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: brown;
+    color: white;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: none;
+    font-family:pixefillysans;
+
+    /* claude */
+}
+.box button:hover{
+    cursor: pointer;
+}
+.block1 .items{
+    padding-left: 25px;
+}
+.block1 .items .boxes .box{
+    margin-right: 60px;
+}
+.pagination img{
+    width: 5px;
+    height: 5px;
+} 
+.block1 .items .pagination a{
+    margin: 0 7px;
+    color: black;
+    text-decoration: none;
+}
+.block1 .items .pagination{
+    text-align: center;
+}
+.block1 .items .pagination a:hover{
+    color: brown;
+    font-weight: 600;
+}
+.items .name h3{
+    margin-bottom: 30px;
+    font-weight: 550;
+    border-bottom: 2px solid #0000003f;
+    text-align: center;
+    padding: 5px;
+    color: black;
+}
+.news .name h3{
+    margin: 70px 0;
+    margin-bottom: 30px;
+    font-weight: 550;
+    border-bottom: 2px solid #0000003f;
+    text-align: center;
+    padding: 5px;
+    color: black;
+}
+.popular .name h3{
+    margin: 70px 0;
+    margin-bottom: 30px;
+    font-weight: 550;
+    border-bottom: 2px solid #0000003f;
+    text-align: center;
+    padding: 5px;
+    color: black;
+}
+.news{
+    width: 865px;
+    margin-left: 20%;
+}
+.news .boxes .box{
+    margin-right: 60px;
+}
+.popular{
+    width: 865px;
+    margin-left: 20%;
+}
+.popular .boxes .box{
+    margin-right: 60px;
+}
+.registration h2{
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 20px;
+    margin-top: 40px;
+}
+.registration div form div input[type="submit"]{
+    width: 18px;
+    height: 18px;
+    background: url(../images/галочка.png) no-repeat;
+    background-size: cover ;
+    border: none;
+}
+.registration div form div input[type="submit"]:hover{
+    cursor: pointer;
+}
+.registration div form{
+    height: 18px;
+    margin-bottom: 35px;  
+}
+ .registration div form div{
+    justify-content: center;
+    padding: 10px 15px;
+    border: 1px solid brown;
+    border-radius: 20px;
+    width: 260px;
+} 
+.registration div form div input[type="e-mail"]{
+    border: none;
+    width:90% ;
+    font-family: pixefillysans;
+    font-size: 0.938em;
+}
+.registration div form div input[type="password"]{
+    border: none;
+    width:90% ;
+    font-family: pixefillysans;
+    font-size: 0.938em;
+}
+.registration div form[type="post"]{
+    margin-left: 25%;
+}
+.registration div form[type="password"]{
+    margin-right: 25%;
+}
+.registration p{
+    font-size: 0.875em;
+    color:  #000000b6;
+    text-align: center;
+    margin-bottom: 30px;
+}
+.registration p a{
+    font-size: 0.938;
+    font-weight: 550;
+    color: black;
+}
